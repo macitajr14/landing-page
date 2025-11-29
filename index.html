@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Portfolio | Creative & Minimal</title>
+    
+    <!-- Fonte Inter (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Tailwind CSS (Configurado via CDN para prototipagem rápida, mas com config customizada) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Cores Semânticas (NUNCA hardcoded)
+                        primary: '#2563eb', // Azul Elétrico Tech
+                        secondary: '#64748b', // Cinza Slate
+                        dark: '#0f172a', // Quase preto para texto
+                        surface: '#f8fafc', // Fundo off-white
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-dark antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+
+    <!-- Navegação Flutuante -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 p-6" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center glass-nav px-6 py-4 rounded-full">
+            <a href="#" class="text-xl font-bold tracking-tighter hover:text-primary transition-colors">
+                dev<span class="text-primary">.io</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-secondary">
+                <a href="#work" class="hover:text-dark transition-colors">Projetos</a>
+                <a href="#stack" class="hover:text-dark transition-colors">Stack</a>
+                <a href="#about" class="hover:text-dark transition-colors">Sobre</a>
+            </div>
+            <a href="#contact" class="px-5 py-2 bg-dark text-white text-sm font-semibold rounded-full hover:bg-primary transition-all duration-300 transform hover:scale-105">
+                Fale Comigo
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-40 pb-20 px-6 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8 animate-fade-in-up">
+                <div class="inline-block px-3 py-1 border border-secondary/20 rounded-full text-xs font-medium text-secondary tracking-wide bg-white">
+                    DISPONÍVEL PARA FREELANCE
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                    Código Limpo.<br>
+                    Design <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Criativo.</span>
+                </h1>
+                <p class="text-lg text-secondary max-w-md leading-relaxed">
+                    Desenvolvedor Full-Stack especializado em construir experiências digitais minimalistas, performáticas e escaláveis.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#work" class="px-8 py-4 bg-primary text-white font-semibold rounded-lg shadow-lg shadow-primary/30 hover:shadow-primary/50 transition-all duration-300 hover:-translate-y-1">
+                        Ver Projetos
+                    </a>
+                    <a href="#contact" class="px-8 py-4 bg-white border border-secondary/20 text-dark font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all duration-300">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative lg:h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl animate-fade-in delay-200 group">
+                <!-- Imagem Gerada: Setup Minimalista -->
+                <img 
+                    src="assets/images/hero-setup.jpg" 
+                    alt="Workspace Minimalista" 
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-prompt="minimalist developer workspace, white desk, macbook pro with code on screen, natural soft lighting, plant, 8k, photorealistic, cinematic angle, clean aesthetic"
+                    data-aspect-ratio="4:5"
+                />
+                <!-- Overlay Decorativo -->
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-20"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tech Stack (Marquee Style) -->
+    <section id="stack" class="py-12 border-y border-secondary/10 bg-white">
+        <div class="max-w-7xl mx-auto px-6 mb-8 text-center">
+            <p class="text-sm text-secondary font-semibold uppercase tracking-widest">Tecnologias que domino</p>
+        </div>
+        <div class="flex justify-center gap-8 md:gap-16 flex-wrap opacity-60 grayscale hover:grayscale-0 transition-all duration-500 px-6">
+            <!-- Ícones representativos (texto para simplificar, idealmente seriam SVGs) -->
+            <span class="text-xl font-bold">React</span>
+            <span class="text-xl font-bold">Node.js</span>
+            <span class="text-xl font-bold">TypeScript</span>
+            <span class="text-xl font-bold">Tailwind</span>
+            <span class="text-xl font-bold">Next.js</span>
+            <span class="text-xl font-bold">PostgreSQL</span>
+        </div>
+    </section>
+
+    <!-- Projetos (Grid Criativo/Assimétrico) -->
+    <section id="work" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-2">Trabalhos Selecionados</h2>
+                    <p class="text-secondary">Uma coleção de experimentos e produtos.</p>
+                </div>
+                <a href="#" class="hidden md:block text-primary font-medium hover:underline">Ver todos -></a>
+            </div>
+
+            <!-- Grid Assimétrico -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- Projeto 1 (Grande) -->
+                <article class="group cursor-pointer project-card">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/3] mb-6 shadow-sm border border-secondary/10">
+                        <img 
+                            src="assets/images/project-1.jpg" 
+                            alt="Dashboard Financeiro" 
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            data-prompt="ui design of a modern fintech dashboard, clean white interface, minimalist charts, blue accents, high quality, 4k"
+                        />
+                        <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/10 transition-colors duration-300"></div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-bold group-hover:text-primary transition-colors">FinTech Dashboard</h3>
+                            <p class="text-secondary mt-1">Front-End / UX Design</p>
+                        </div>
+                        <span class="px-3 py-1 border border-secondary/20 rounded-full text-xs">2023</span>
+                    </div>
+                </article>
+
+                <!-- Projeto 2 (Deslocado para baixo em telas grandes para efeito criativo) -->
+                <article class="group cursor-pointer project-card md:mt-24">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/3] mb-6 shadow-sm border border-secondary/10">
+                        <img 
+                            src="assets/images/project-2.jpg" 
+                            alt="App Mobile E-commerce" 
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            data-prompt="mobile app interface for fashion ecommerce, minimalist style, product photography, clean typography, iphone mockup presentation"
+                        />
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-bold group-hover:text-primary transition-colors">Moda Minimal</h3>
+                            <p class="text-secondary mt-1">Mobile App / React Native</p>
+                        </div>
+                        <span class="px-3 py-1 border border-secondary/20 rounded-full text-xs">2024</span>
+                    </div>
+                </article>
+
+                 <!-- Projeto 3 -->
+                 <article class="group cursor-pointer project-card">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/3] mb-6 shadow-sm border border-secondary/10">
+                        <img 
+                            src="assets/images/project-3.jpg" 
+                            alt="Plataforma SaaS" 
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            data-prompt="saas landing page, isometric 3d illustration, abstract shapes, tech startup vibe, white background, blue and purple gradient"
+                        />
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-bold group-hover:text-primary transition-colors">SaaS Analytics</h3>
+                            <p class="text-secondary mt-1">Full-Stack Development</p>
+                        </div>
+                        <span class="px-3 py-1 border border-secondary/20 rounded-full text-xs">2024</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre / Footer Minimalista -->
+    <footer id="contact" class="bg-white pt-24 pb-12 px-6 border-t border-secondary/10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl md:text-6xl font-bold mb-8">Vamos criar algo <br> extraordinário juntos?</h2>
+            <p class="text-lg text-secondary mb-12">
+                Atualmente disponível para novos projetos. Se você tem uma ideia ou precisa escalar seu produto, entre em contato.
+            </p>
+            <a href="mailto:ola@exemplo.com" class="inline-block px-10 py-5 bg-dark text-white text-lg font-bold rounded-full hover:bg-primary transition-all duration-300 shadow-xl shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1">
+                Iniciar Projeto
+            </a>
+            
+            <div class="mt-24 flex justify-between items-center text-sm text-secondary border-t border-secondary/10 pt-8">
+                <p>&copy; 2024 Dev Portfolio.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-primary transition-colors">LinkedIn</a>
+                    <a href="#" class="hover:text-primary transition-colors">Twitter</a>
+                    <a href="#" class="hover:text-primary transition-colors">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
